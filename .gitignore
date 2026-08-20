@@ -1,0 +1,24 @@
+# 생성물 · 동기화 데이터
+docs/papers/
+zotero-attachments/
+
+# 비밀
+.env
+**/.env
+*.key
+
+# 로컬/OS
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+.conda/
+
+# Zotero DB (절대 커밋하지 않음)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.bak
+parent.lock

@@ -1,0 +1,22 @@
+// Zotero 프로필의 user.js (시작 시 적용)
+// 경로는 새 PC의 실제 값으로 바꾸세요.
+user_pref("xpinstall.signatures.required", false);
+user_pref("extensions.autoDisableScopes", 0);
+user_pref("extensions.enabledScopes", 15);
+user_pref("extensions.startupScanScopes", 15);
+
+user_pref("extensions.zotero.papercurio.enable", true);
+user_pref("extensions.zotero.papercurio.PAPER_CURATION_ROOT", "C:\\Users\\YOUR_WINDOWS_USER\\paper-curation");
+user_pref("extensions.zotero.papercurio.OUTPUT_FALLBACK_DIR", "G:\\내 드라이브\\paper_curio");
+user_pref("extensions.zotero.papercurio.PYTHON_PATH", "C:\\Users\\YOUR_WINDOWS_USER\\miniforge3\\envs\\py312\\python.exe");
+user_pref("extensions.zotero.papercurio.CHAT_LANG", "ko");
+user_pref("extensions.zotero.papercurio.CHAT_MAX_TOKENS", 32000);
+user_pref("extensions.zotero.papercurio.OVERWRITE_EXISTING", false);
+user_pref("extensions.zotero.papercurio.COMPARE_IMAGE", true);
+user_pref("extensions.zotero.papercurio.OPENALEX_EMAIL", "YOUR_EMAIL@example.com");
+user_pref("extensions.zotero.papercurio.ANTHROPIC_MODEL", "claude-sonnet-5");
+user_pref("extensions.zotero.papercurio.OPENAI_MODEL", "gpt-5");
+user_pref("extensions.zotero.papercurio.GEMINI_MODEL", "gemini-3.1-pro-preview");
+
+user_pref("extensions.zotero.baseAttachmentPath", "G:\\내 드라이브\\paper_curio\\zotero-attachments");
+user_pref("extensions.zotero.saveRelativeAttachmentPath", true);

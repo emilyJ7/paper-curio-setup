@@ -1,0 +1,14 @@
+{
+  "zotero": {
+    "email": "YOUR_EMAIL@example.com",
+    "collections": {
+      "agents": "agents"
+    },
+    "pdf_dir": "C:\\Users\\YOUR_WINDOWS_USER\\Zotero",
+    "pdf_dir_by_host": {},
+    "pdf_dir_candidates": [
+      "C:\\Users\\YOUR_WINDOWS_USER\\Zotero"
+    ]
+  },
+  "unpaywall_email": "YOUR_EMAIL@example.com"
+}
